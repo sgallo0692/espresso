@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espresso Pod Database</title>
+    <!-- Google Font for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- DataTables CSS -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Espresso Pod Database</h1>
+        <p class="tagline">Explore Nespresso OriginalLine and VertuoLine pods with caffeine content, intensity ratings and flavour notes.</p>
+    </header>
+    <main>
+        <section class="filters">
+            <!-- Line filter -->
+            <div class="filter-group">
+                <label for="lineFilter">Line:</label>
+                <select id="lineFilter">
+                    <option value="">All lines</option>
+                    <option value="OriginalLine">OriginalLine</option>
+                    <option value="VertuoLine">VertuoLine</option>
+                </select>
+            </div>
+            <!-- Aromatic profile filter (populated dynamically) -->
+            <div class="filter-group">
+                <label for="aromaFilter">Aromatic profile:</label>
+                <select id="aromaFilter">
+                    <option value="">All profiles</option>
+                </select>
+            </div>
+            <!-- Year introduced filter (populated dynamically) -->
+            <div class="filter-group">
+                <label for="yearFilter">Year introduced:</label>
+                <select id="yearFilter">
+                    <option value="">All years</option>
+                </select>
+            </div>
+        </section>
+        <section class="table-section">
+            <table id="podTable" class="display" style="width:100%">
+                <!-- DataTables will populate this table -->
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>Data sourced from <a href="https://docs.google.com/spreadsheets/d/1BZ3MVT9Jr1NmYBIlXPKI-Otgv7clnrXr-mBQtT3gln0/edit" target="_blank">Alvin's Nespresso coffee capsule info</a> (updated <strong>October&nbsp;7,&nbsp;2025</strong>).</p>
+    </footer>
+    <!-- jQuery and DataTables JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    <!-- Data for the table -->
+    <script src="data.js"></script>
+    <!-- Custom script that builds the DataTable -->
+    <script src="script.js"></script>
+</body>
+</html>
