@@ -19,7 +19,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 68.0,
-    "review": "Aged Sumatra Vintage 2016",
     "year_introduced": 2016.0,
     "image": "images/aged_sumatra.png"
   },
@@ -43,7 +42,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 80.0,
-    "review": "Amaha awe Uganda",
     "year_introduced": 2020.0,
     "image": "images/amaha_awe_uganda.png"
   },
@@ -67,7 +65,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 63.0,
-    "review": "Arpeggio",
     "year_introduced": null,
     "image": "images/arpeggio.png"
   },
@@ -91,7 +88,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 2.0,
-    "review": "Arpeggio Decaffeinato",
     "year_introduced": 2015.0,
     "image": "images/arpeggio_decaffeinato.png"
   },
@@ -115,7 +111,6 @@ const podData = [
     "body": 4.0,
     "roasting": 3.0,
     "caffeine": 95.0,
-    "review": "",
     "year_introduced": 2024.0,
     "image": "images/arpeggio_extra.png"
   },
@@ -139,7 +134,6 @@ const podData = [
     "body": 2.0,
     "roasting": 5.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2022.0,
     "image": "images/brazil_organic.png"
   },
@@ -163,7 +157,6 @@ const podData = [
     "body": 1.0,
     "roasting": 1.0,
     "caffeine": 104.0,
-    "review": "Buenos Aires Lungo",
     "year_introduced": 2021.0,
     "image": "images/buenos_aires_lungo.png"
   },
@@ -187,7 +180,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/caf_joyeux.png"
   },
@@ -211,7 +203,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 70.0,
-    "review": "Cafecito de Cuba",
     "year_introduced": 2019.0,
     "image": "images/cafecito_de_cuba.png"
   },
@@ -235,7 +226,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 65.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/caff_florian.png"
   },
@@ -259,7 +249,6 @@ const podData = [
     "body": 3.0,
     "roasting": 5.0,
     "caffeine": 110.0,
-    "review": "Cape Town Envivo Lungo",
     "year_introduced": 2021.0,
     "image": "images/cape_town_lungo.png"
   },
@@ -283,7 +272,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 70.0,
-    "review": "Capriccio",
     "year_introduced": 1986.0,
     "image": "images/capriccio.png"
   },
@@ -307,7 +295,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/caramello.png"
   },
@@ -331,7 +318,6 @@ const podData = [
     "body": null,
     "roasting": 1.0,
     "caffeine": 49.0,
-    "review": "Chiaro",
     "year_introduced": null,
     "image": "images/chiaro.png"
   },
@@ -355,7 +341,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/cioccolatino.png"
   },
@@ -379,7 +364,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/coconut_vanilla_flavor_over_ice.png"
   },
@@ -403,7 +387,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 64.0,
-    "review": "Colombia",
     "year_introduced": null,
     "image": "images/colombia.png"
   },
@@ -427,7 +410,6 @@ const podData = [
     "body": null,
     "roasting": 5.0,
     "caffeine": 103.0,
-    "review": "Corto",
     "year_introduced": null,
     "image": "images/corto.png"
   },
@@ -451,7 +433,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 59.0,
-    "review": "Cosi",
     "year_introduced": 1986.0,
     "image": "images/cosi.png"
   },
@@ -475,7 +456,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/decaffeinato.png"
   },
@@ -499,7 +479,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 58.0,
-    "review": "Esperanza de Colombia",
     "year_introduced": 2019.0,
     "image": "images/esperanza_de_colombia.png"
   },
@@ -523,7 +502,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 65.0,
-    "review": "Ethiopia",
     "year_introduced": null,
     "image": "images/ethiopia.png"
   },
@@ -547,7 +525,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/festive_collection_espresso.png"
   },
@@ -571,7 +548,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/fc_flav_cinnamon_candied_tamarind.png"
   },
@@ -595,7 +571,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/fc_flav_sweet_almond_hibiscus.png"
   },
@@ -619,7 +594,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 72.0,
-    "review": "Freddo Delicato",
     "year_introduced": 2021.0,
     "image": "images/freddo_delicato.png"
   },
@@ -643,7 +617,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 56.0,
-    "review": "Freddo Intenso",
     "year_introduced": 2021.0,
     "image": "images/freddo_intenso.png"
   },
@@ -667,7 +640,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 68.0,
-    "review": "Galapagos Special Reserve",
     "year_introduced": 2021.0,
     "image": "images/galapagos_special_reserve.png"
   },
@@ -691,7 +663,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 72.0,
-    "review": "Hawaii Kona",
     "year_introduced": 2012.0,
     "image": "images/hawaii_kona.png"
   },
@@ -715,7 +686,6 @@ const podData = [
     "body": 4.0,
     "roasting": 5.0,
     "caffeine": 105.0,
-    "review": "India",
     "year_introduced": null,
     "image": "images/india.png"
   },
@@ -739,7 +709,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 72.0,
-    "review": "Indonesia",
     "year_introduced": null,
     "image": "images/indonesia.png"
   },
@@ -763,7 +732,6 @@ const podData = [
     "body": 5.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/ispirazione_aosta.png"
   },
@@ -787,7 +755,6 @@ const podData = [
     "body": 5.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/ispirazione_emilia.png"
   },
@@ -811,7 +778,6 @@ const podData = [
     "body": 5.0,
     "roasting": 4.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/ispirazione_palermo.png"
   },
@@ -835,7 +801,6 @@ const podData = [
     "body": 4.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/ispirazione_sicily.png"
   },
@@ -859,7 +824,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 85.0,
-    "review": "WE Istanbul Espresso",
     "year_introduced": 2022.0,
     "image": "images/istanbul_espresso.png"
   },
@@ -883,7 +847,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 62.0,
-    "review": "Jamaica Blue Mountain",
     "year_introduced": 2021.0,
     "image": "images/jamaica_blue_mountain.png"
   },
@@ -907,7 +870,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": null,
-    "review": "Kahawa ya Congo",
     "year_introduced": 2021.0,
     "image": "images/kahawa_ya_congo.png"
   },
@@ -931,7 +893,6 @@ const podData = [
     "body": 5.0,
     "roasting": 5.0,
     "caffeine": 113.0,
-    "review": "Kazaar",
     "year_introduced": 2010.0,
     "image": "images/kazaar.png"
   },
@@ -955,7 +916,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 70.0,
-    "review": "WE Lisbon Bica",
     "year_introduced": 2024.0,
     "image": "images/lisbon_bica.png"
   },
@@ -979,7 +939,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 64.0,
-    "review": "Livanto",
     "year_introduced": 1995.0,
     "image": "images/livanto.png"
   },
@@ -1003,7 +962,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/maple_pecan.png"
   },
@@ -1027,7 +985,6 @@ const podData = [
     "body": 4.0,
     "roasting": 5.0,
     "caffeine": 85.0,
-    "review": "Miami",
     "year_introduced": 2022.0,
     "image": "images/miami.png"
   },
@@ -1051,7 +1008,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 50.0,
-    "review": "N\u00ba 20",
     "year_introduced": 2023.0,
     "image": "images/n_20.png"
   },
@@ -1075,7 +1031,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2024.0,
     "image": "images/nespresso_for_change_please.png"
   },
@@ -1099,7 +1054,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 65.0,
-    "review": "Nicaragua",
     "year_introduced": null,
     "image": "images/nicaragua.png"
   },
@@ -1123,7 +1077,6 @@ const podData = [
     "body": 5.0,
     "roasting": 5.0,
     "caffeine": 109.0,
-    "review": "Napoli",
     "year_introduced": 2019.0,
     "image": "images/napoli.png"
   },
@@ -1147,7 +1100,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/nocciola.png"
   },
@@ -1171,7 +1123,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 57.0,
-    "review": "Papua New Guinea",
     "year_introduced": 2022.0,
     "image": "images/papua_new_guinea.png"
   },
@@ -1195,7 +1146,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 75.0,
-    "review": "WE Paris Espresso",
     "year_introduced": 2022.0,
     "image": "images/paris_espresso.png"
   },
@@ -1219,7 +1169,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "Peru Organic",
     "year_introduced": 2021.0,
     "image": "images/peru_organic.png"
   },
@@ -1243,7 +1192,6 @@ const podData = [
     "body": 5.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/peru_organic.png"
   },
@@ -1267,7 +1215,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/pistachio_vanilla_flavor_over_ice.png"
   },
@@ -1291,7 +1238,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "Pumpkin Spice Cake",
     "year_introduced": 2022.0,
     "image": "images/pumpkin_spice_cake.png"
   },
@@ -1315,7 +1261,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 77.0,
-    "review": "Rio de Janeiro",
     "year_introduced": 2022.0,
     "image": "images/rio_de_janeiro_espresso.png"
   },
@@ -1339,7 +1284,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 75.0,
-    "review": "Ristretto",
     "year_introduced": 1997.0,
     "image": "images/ristretto.png"
   },
@@ -1363,7 +1307,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 2.0,
-    "review": "Ristretto Decaffeinato",
     "year_introduced": null,
     "image": "images/ristretto_decaffeinato.png"
   },
@@ -1387,7 +1330,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 63.0,
-    "review": "Roma",
     "year_introduced": 1991.0,
     "image": "images/roma.png"
   },
@@ -1411,7 +1353,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 60.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/samra_tanzania_blend.png"
   },
@@ -1435,7 +1376,6 @@ const podData = [
     "body": 4.0,
     "roasting": 2.0,
     "caffeine": 73.0,
-    "review": "Scuro",
     "year_introduced": null,
     "image": "images/scuro.png"
   },
@@ -1459,7 +1399,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 82.0,
-    "review": "Shanghai Lungo",
     "year_introduced": 2021.0,
     "image": "images/shanghai_lungo.png"
   },
@@ -1483,7 +1422,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 80.0,
-    "review": "Stockholm Fortissio Lungo",
     "year_introduced": 2021.0,
     "image": "images/stockholm_fortissio_lungo.png"
   },
@@ -1507,7 +1445,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 56.0,
-    "review": "Tamuka mu Zimbabwe",
     "year_introduced": 2020.0,
     "image": "images/tamuka_mu_zimbabwe.png"
   },
@@ -1531,7 +1468,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 82.0,
-    "review": "Tokyo Vivalto Lungo",
     "year_introduced": 2021.0,
     "image": "images/tokyo_vivalto_lungo.png"
   },
@@ -1555,7 +1491,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": 2023.0,
     "image": "images/vaniglia.png"
   },
@@ -1579,7 +1514,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 2.0,
-    "review": "",
     "year_introduced": 2025.0,
     "image": "images/vaniglia_decaffeinato.png"
   },
@@ -1603,7 +1537,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 77.0,
-    "review": "Venezia",
     "year_introduced": 2020.0,
     "image": "images/venezia.png"
   },
@@ -1627,7 +1560,6 @@ const podData = [
     "body": 2.0,
     "roasting": 3.0,
     "caffeine": 75.0,
-    "review": "Vienna Linizio Lungo",
     "year_introduced": 2021.0,
     "image": "images/vienna_linizio_lungo.png"
   },
@@ -1651,7 +1583,6 @@ const podData = [
     "body": 2.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2024.0,
     "image": "images/vienna_lungo_decaffeinato.png"
   },
@@ -1675,7 +1606,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 64.0,
-    "review": "Volluto",
     "year_introduced": 1986.0,
     "image": "images/volluto.png"
   },
@@ -1699,7 +1629,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 1.7,
-    "review": "Volluto Decaffeinato",
     "year_introduced": 2015.0,
     "image": "images/volluto_decaffeinato.png"
   },
@@ -1723,7 +1652,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2024.0,
     "image": "images/zambia.png"
   },
@@ -1747,33 +1675,8 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": 2024.0,
     "image": "images/zurich_lungo.png"
-  },
-  {
-    "name": "Feedback and\nquestions\nare welcome!",
-    "line": "OriginalLine",
-    "type": "EXCITING TIPS TO READ! :-)\n- See secret notes (mouseover this cell for details) _____________\u2b08\n- Sort by any column (hover over top of column, click arrow, select Sort)",
-    "ristretto": "",
-    "espresso": "",
-    "lungo": "",
-    "gran_lungo": "",
-    "next_pop": "",
-    "notes": "",
-    "oz_ml": "",
-    "includes_robusta": "",
-    "aromatic_profile": "",
-    "grams": null,
-    "intensity": null,
-    "bitterness": null,
-    "acidity": null,
-    "body": null,
-    "roasting": null,
-    "caffeine": null,
-    "review": "",
-    "year_introduced": null,
-    "image": "images/feedback_and_questions_are_welcome.png"
   },
   {
     "name": "Active with B6",
@@ -1795,7 +1698,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 120.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/active_with_b6.png"
   },
@@ -1819,7 +1721,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/aged_sumatra.png"
   },
@@ -1843,7 +1744,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 108.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/altissio.png"
   },
@@ -1867,7 +1767,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 4.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/altissio_decaffeinato.png"
   },
@@ -1891,7 +1790,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/alto_ambrato.png"
   },
@@ -1915,7 +1813,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 190.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/alto_onice.png"
   },
@@ -1939,7 +1836,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 135.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/amaha_awe_uganda.png"
   },
@@ -1963,7 +1859,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 150.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/arondio.png"
   },
@@ -1987,7 +1882,6 @@ const podData = [
     "body": 2.0,
     "roasting": 1.0,
     "caffeine": 105.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/bianco_doppio.png"
   },
@@ -2011,7 +1905,6 @@ const podData = [
     "body": 2.0,
     "roasting": 5.0,
     "caffeine": 160.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/bianco_forte.png"
   },
@@ -2035,7 +1928,6 @@ const podData = [
     "body": null,
     "roasting": 3.0,
     "caffeine": 75.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/bianco_piccolo.png"
   },
@@ -2059,7 +1951,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/blue_bottle_blend_no_2.png"
   },
@@ -2083,7 +1974,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 156.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/caf_de_cuba.png"
   },
@@ -2107,7 +1997,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/caf_joyeux.png"
   },
@@ -2131,7 +2020,6 @@ const podData = [
     "body": 3.0,
     "roasting": 5.0,
     "caffeine": 165.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/cafecito_de_puerto_rico.png"
   },
@@ -2155,7 +2043,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/coconut_vanilla_over_ice.png"
   },
@@ -2179,7 +2066,6 @@ const podData = [
     "body": null,
     "roasting": 2.0,
     "caffeine": 114.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/cold_brew_intense.png"
   },
@@ -2203,7 +2089,6 @@ const podData = [
     "body": 1.0,
     "roasting": 1.0,
     "caffeine": 165.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/colombia.png"
   },
@@ -2227,7 +2112,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/costa_rica.png"
   },
@@ -2251,7 +2135,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 144.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/diavolitto.png"
   },
@@ -2275,7 +2158,6 @@ const podData = [
     "body": 2.0,
     "roasting": 3.0,
     "caffeine": 135.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/double_espresso_chiaro.png"
   },
@@ -2299,7 +2181,6 @@ const podData = [
     "body": 4.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/double_espresso_chiaro_decaffeinato.png"
   },
@@ -2323,7 +2204,6 @@ const podData = [
     "body": 2.0,
     "roasting": 3.0,
     "caffeine": 133.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/double_espresso_dolce.png"
   },
@@ -2347,7 +2227,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 150.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/double_espresso_scuro.png"
   },
@@ -2371,7 +2250,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/el_salvador.png"
   },
@@ -2395,7 +2273,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 150.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/esperanza_de_colombia.png"
   },
@@ -2419,7 +2296,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 119.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/ethiopia.png"
   },
@@ -2443,7 +2319,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/fc_double_espresso.png"
   },
@@ -2467,7 +2342,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/fc_flav_cinnamon_candied_tamarind.png"
   },
@@ -2491,7 +2365,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/fc_flav_sweet_almond_hibiscus.png"
   },
@@ -2515,7 +2388,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 195.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/fortado.png"
   },
@@ -2539,7 +2411,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 7.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/fortado_decaffeinato.png"
   },
@@ -2563,7 +2434,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/gingerbread_le.png"
   },
@@ -2587,7 +2457,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 85.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/ginseng_delight.png"
   },
@@ -2611,7 +2480,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 159.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/golden_caramel.png"
   },
@@ -2635,7 +2503,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 83.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/half_caffeinato.png"
   },
@@ -2659,7 +2526,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/hawaii_kona_le.png"
   },
@@ -2683,7 +2549,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/hazelino_muffin.png"
   },
@@ -2707,7 +2572,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 165.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/ice_forte.png"
   },
@@ -2731,7 +2595,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 165.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/ice_leggero.png"
   },
@@ -2755,7 +2618,6 @@ const podData = [
     "body": 4.0,
     "roasting": 5.0,
     "caffeine": 152.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/il_caff.png"
   },
@@ -2779,7 +2641,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 120.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/inizio.png"
   },
@@ -2803,7 +2664,6 @@ const podData = [
     "body": 2.0,
     "roasting": 3.0,
     "caffeine": 195.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/intenso_coffee.png"
   },
@@ -2827,7 +2687,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 62.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/jamaica_blue_mountain_le.png"
   },
@@ -2851,7 +2710,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 150.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/kahawa_ya_congo.png"
   },
@@ -2875,7 +2733,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 125.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/maple_pecan.png"
   },
@@ -2899,7 +2756,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/melozio.png"
   },
@@ -2923,7 +2779,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 200.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/melozio_boost.png"
   },
@@ -2947,7 +2802,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 11.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/melozio_decaffeinato.png"
   },
@@ -2971,7 +2825,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": 190.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/mexico.png"
   },
@@ -2995,7 +2848,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/nespresso_for_change_please.png"
   },
@@ -3019,7 +2871,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/nola_style_blend.png"
   },
@@ -3043,7 +2894,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 87.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/n_20.png"
   },
@@ -3067,7 +2917,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/oatly_barista_edition.png"
   },
@@ -3091,7 +2940,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/odacio.png"
   },
@@ -3115,7 +2963,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 110.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/orafio.png"
   },
@@ -3139,7 +2986,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/papua_new_guinea.png"
   },
@@ -3163,7 +3009,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/peppermint_pinwheel_le.png"
   },
@@ -3187,7 +3032,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 85.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/peru_organic.png"
   },
@@ -3211,7 +3055,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 120.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/pistachio_vanilla_over_ice.png"
   },
@@ -3235,7 +3078,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 230.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/pour_over_style_intense.png"
   },
@@ -3259,7 +3101,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 257.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/pour_over_style_mild.png"
   },
@@ -3283,7 +3124,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 140.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/pumpkin_spice_cake_le.png"
   },
@@ -3307,7 +3147,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 160.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/rich_chocolate.png"
   },
@@ -3331,7 +3170,6 @@ const podData = [
     "body": 3.0,
     "roasting": 4.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/ristretto_classico.png"
   },
@@ -3355,7 +3193,6 @@ const podData = [
     "body": 5.0,
     "roasting": 4.0,
     "caffeine": 120.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/ristretto_intenso.png"
   },
@@ -3379,7 +3216,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/roasted_hazelnut.png"
   },
@@ -3403,7 +3239,6 @@ const podData = [
     "body": 1.0,
     "roasting": 1.0,
     "caffeine": 133.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/solelio.png"
   },
@@ -3427,7 +3262,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/stormio.png"
   },
@@ -3451,7 +3285,6 @@ const podData = [
     "body": 4.0,
     "roasting": 4.0,
     "caffeine": 200.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/stormio_boost.png"
   },
@@ -3475,7 +3308,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 120.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/sunny_almond_vanilla_over_ice.png"
   },
@@ -3499,7 +3331,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 166.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/sweet_vanilla.png"
   },
@@ -3523,7 +3354,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/sweet_vanilla_decaffeinato.png"
   },
@@ -3547,7 +3377,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": 56.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/tamuka_mu_zimbabwe.png"
   },
@@ -3571,7 +3400,6 @@ const podData = [
     "body": 3.0,
     "roasting": 2.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/togetherness_blend.png"
   },
@@ -3595,7 +3423,6 @@ const podData = [
     "body": null,
     "roasting": null,
     "caffeine": 165.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/tropical_coconut_flavor_over_ice.png"
   },
@@ -3619,7 +3446,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 166.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/vanilla_custard_pie.png"
   },
@@ -3643,7 +3469,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": 170.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/vivida_with_b12.png"
   },
@@ -3667,7 +3492,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 64.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/voltesso.png"
   },
@@ -3691,7 +3515,6 @@ const podData = [
     "body": 2.0,
     "roasting": 2.0,
     "caffeine": 132.0,
-    "review": "",
     "year_introduced": null,
     "image": "images/white_chocolate_strawberry.png"
   },
@@ -3715,7 +3538,6 @@ const podData = [
     "body": 3.0,
     "roasting": 3.0,
     "caffeine": null,
-    "review": "",
     "year_introduced": null,
     "image": "images/zambia.png"
   }

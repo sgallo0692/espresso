@@ -70,7 +70,6 @@ $(document).ready(function() {
         { data: 'acidity', title: 'Acidity', type: 'num' },
         { data: 'body', title: 'Body', type: 'num' },
         { data: 'roasting', title: 'Roasting', type: 'num' },
-        { data: 'review', title: 'Review' },
         { data: 'year_introduced', title: 'Year Introduced', type: 'num' },
         // Hidden columns for filter fields
         { data: 'line', title: 'Line', visible: false },
