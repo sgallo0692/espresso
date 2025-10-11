@@ -83,17 +83,17 @@ $(document).ready(function() {
         { data: 'next_pop', title: 'Next Pop', visible: false }
     ];
 
-    // Column index mapping for easy reference when filtering
+    // new mapping
     const colIndex = {
-        line: 15,
-        type: 16,
-        ristretto: 17,
-        espresso: 18,
-        lungo: 19,
-        gran_lungo: 20,
-        next_pop: 21,
-        aromatic_profile: 6,
-        year_introduced: 14
+      line: 14,
+      type: 15,
+      ristretto: 16,
+      espresso: 17,
+      lungo: 18,
+      gran_lungo: 19,
+      next_pop: 20,
+      aromatic_profile: 5,
+      year_introduced: 12
     };
 
     // Initialise DataTable
