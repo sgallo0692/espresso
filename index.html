@@ -19,31 +19,90 @@
         <p class="tagline">Explore Nespresso OriginalLine and VertuoLine pods with caffeine content, intensity ratings and flavour notes.</p>
     </header>
     <main>
-        <section class="filters">
-            <!-- Line filter -->
-            <div class="filter-group">
-                <label for="lineFilter">Line:</label>
-                <select id="lineFilter">
-                    <option value="">All lines</option>
-                    <option value="OriginalLine">OriginalLine</option>
-                    <option value="VertuoLine">VertuoLine</option>
-                </select>
+        <!-- A simple button to open the filter modal for mobile/tablet devices -->
+        <div class="filter-button-container">
+            <button id="filterBtn" class="filter-btn">Filters</button>
+        </div>
+
+        <!-- Hidden filter modal. It will appear when the Filters button is clicked -->
+        <div id="filterModal" class="filter-modal" aria-hidden="true">
+            <div class="filter-content">
+                <h2>Filter Pods</h2>
+                <div class="filter-group">
+                    <label for="modalLineFilter">Line</label>
+                    <select id="modalLineFilter">
+                        <option value="">All lines</option>
+                        <option value="OriginalLine">OriginalLine</option>
+                        <option value="VertuoLine">VertuoLine</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalTypeFilter">Type</label>
+                    <select id="modalTypeFilter">
+                        <option value="">All types</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalRistrettoFilter">Ristretto</label>
+                    <select id="modalRistrettoFilter">
+                        <option value="">All</option>
+                        <!-- Use logical yes/no values so the script can map to ✓ or empty search -->
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalEspressoFilter">Espresso</label>
+                    <select id="modalEspressoFilter">
+                        <option value="">All</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalLungoFilter">Lungo</label>
+                    <select id="modalLungoFilter">
+                        <option value="">All</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalGranLungoFilter">Gran Lungo</label>
+                    <select id="modalGranLungoFilter">
+                        <option value="">All</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalNextPopFilter">Next Pop</label>
+                    <select id="modalNextPopFilter">
+                        <option value="">All</option>
+                        <!-- Represent Next Pop as yes/no because dataset only contains ✓ or blank -->
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalAromaFilter">Aromatic profile</label>
+                    <select id="modalAromaFilter">
+                        <option value="">All profiles</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="modalYearFilter">Year introduced</label>
+                    <select id="modalYearFilter">
+                        <option value="">All years</option>
+                    </select>
+                </div>
+                <div class="filter-actions">
+                    <button id="applyFilters" class="apply-btn">Apply</button>
+                    <button id="resetFilters" class="reset-btn">Reset</button>
+                    <button id="closeFilters" class="close-btn">Close</button>
+                </div>
             </div>
-            <!-- Aromatic profile filter (populated dynamically) -->
-            <div class="filter-group">
-                <label for="aromaFilter">Aromatic profile:</label>
-                <select id="aromaFilter">
-                    <option value="">All profiles</option>
-                </select>
-            </div>
-            <!-- Year introduced filter (populated dynamically) -->
-            <div class="filter-group">
-                <label for="yearFilter">Year introduced:</label>
-                <select id="yearFilter">
-                    <option value="">All years</option>
-                </select>
-            </div>
-        </section>
+        </div>
         <section class="table-section">
             <table id="podTable" class="display" style="width:100%">
                 <!-- DataTables will populate this table -->
