@@ -47,6 +47,7 @@ $(document).ready(function() {
      * type and brew sizes) are hidden from the table but remain searchable.
      */
     const columns = [
+        /*
         {
             data: 'image',
             title: 'Image',
@@ -58,6 +59,7 @@ $(document).ready(function() {
                 return data;
             }
         },
+        */
         { data: 'name', title: 'Name' },
         { data: 'caffeine', title: 'Caffeine (mg)', type: 'num' },
         { data: 'notes', title: 'Notes' },
