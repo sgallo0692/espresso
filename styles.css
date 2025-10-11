@@ -26,6 +26,23 @@ header h1 {
     opacity: 0.85;
 }
 
+/* Introductory section for SEO content */
+.intro {
+    margin: 1rem 0;
+    line-height: 1.5;
+    color: #444;
+}
+
+.intro h2 {
+    color: #4e342e;
+    margin-top: 0;
+    font-size: 1.75rem;
+}
+
+.intro p {
+    margin-bottom: 1rem;
+}
+
 main {
     max-width: 1200px;
     margin: 0 auto;

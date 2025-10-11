@@ -53,7 +53,9 @@ $(document).ready(function() {
             orderable: false,
             render: function(data, type, row) {
                 if (type === 'display') {
-                    return `<img src="${data}" alt="${row.name}" style="height:32px;width:32px;object-fit:contain;" onerror="this.onerror=null;this.src='images/placeholder.png';" />`;
+                    // Include brand and product in the alt text for SEO and accessibility
+                    const alt = `Nespresso ${row.name} coffee pod`;
+                    return `<img src="${data}" alt="${alt}" style="height:32px;width:32px;object-fit:contain;" onerror="this.onerror=null;this.src='images/placeholder.png';" />`;
                 }
                 return data;
             }
@@ -133,6 +135,82 @@ $(document).ready(function() {
         responsive: true,
         autoWidth: false
     });
+
+    /*
+     * Inject JSON‑LD structured data into the page. Search engines
+     * leverage structured data to better understand the content. Here
+     * we build an ItemList containing a ListItem for each pod in
+     * podData. Each ListItem references a Product schema with
+     * additional properties such as caffeine, grams, intensity and
+     * brewing sizes. The domain is derived from the current location to
+     * produce absolute image URLs. Replace the URL prefix with your
+     * actual domain in production if necessary.
+     */
+    (function buildStructuredData() {
+        try {
+            const origin = window.location.origin === 'null' ? '' : window.location.origin;
+            const items = podData.map((item, idx) => {
+                // build a slug for the anchor url
+                const slug = item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                const additionalProperties = [];
+                // Helper to push property if value is present
+                function addProp(name, value) {
+                    if (value !== null && value !== undefined && value !== '') {
+                        additionalProperties.push({
+                            "@type": "PropertyValue",
+                            "name": name,
+                            "value": value
+                        });
+                    }
+                }
+                addProp('Caffeine (mg)', item.caffeine);
+                addProp('Grams', item.grams);
+                addProp('Intensity', item.intensity);
+                addProp('Bitterness', item.bitterness);
+                addProp('Acidity', item.acidity);
+                addProp('Body', item.body);
+                addProp('Roasting', item.roasting);
+                addProp('Line', item.line);
+                addProp('Type', item.type);
+                addProp('Ristretto', item.ristretto);
+                addProp('Espresso', item.espresso);
+                addProp('Lungo', item.lungo);
+                addProp('Gran Lungo', item.gran_lungo);
+                addProp('Next Pop', item.next_pop);
+                return {
+                    "@type": "ListItem",
+                    "position": idx + 1,
+                    "url": `https://example.com/#${slug}`,
+                    "name": item.name,
+                    "item": {
+                        "@type": "Product",
+                        "name": item.name,
+                        "description": item.notes || '',
+                        "image": origin ? `${origin}/${item.image}` : item.image,
+                        "brand": {
+                            "@type": "Brand",
+                            "name": "Nespresso"
+                        },
+                        "identifier": item.name,
+                        "additionalProperty": additionalProperties
+                    }
+                };
+            });
+            const schema = {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "name": "Nespresso Pod Caffeine Database",
+                "description": "A comprehensive list of Nespresso OriginalLine and VertuoLine coffee pods with caffeine content, flavor notes, intensity ratings and more.",
+                "itemListElement": items
+            };
+            const ldScript = document.createElement('script');
+            ldScript.type = 'application/ld+json';
+            ldScript.text = JSON.stringify(schema);
+            document.head.appendChild(ldScript);
+        } catch (e) {
+            console.error('Failed to build structured data', e);
+        }
+    })();
 
     /*
      * Apply yes/no filters to boolean columns. A value of 'yes' corresponds

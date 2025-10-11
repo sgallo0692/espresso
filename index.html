@@ -3,7 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Espresso Pod Database</title>
+    <!--
+      SEO meta tags
+      The title and description below use important keywords related to Nespresso and
+      espresso pods to improve search engine visibility. Adjust these values to
+      incorporate high‑volume keywords from your keyword research (Google Keyword Planner).
+    -->
+    <title>Nespresso Pod Caffeine Database – Caffeine Content, Flavor Notes & Intensity Ratings</title>
+    <meta name="description" content="Discover detailed information for every Nespresso OriginalLine and VertuoLine coffee pod, including caffeine content, flavor notes, intensity ratings, grams of coffee and brew sizes. Use our search and filter tools to find your perfect espresso or lungo capsule.">
+    <!--
+      Keywords are selected to reflect common search phrases around Nespresso pods,
+      VertuoLine and OriginalLine capsules, caffeine charts and espresso tasting
+      notes. Feel free to refine this list with high‑volume keywords from your
+      keyword planner when deploying to production.
+    -->
+    <meta name="keywords" content="Nespresso pod caffeine, espresso pod chart, VertuoLine coffee capsules, OriginalLine coffee capsules, Nespresso intensity ratings, coffee pod caffeine mg, espresso roast levels, Nespresso flavors, decaf Nespresso, lungo caffeine, ristretto pods">
+    <meta name="robots" content="index, follow">
+    <!-- Canonical URL: update the href to your final domain once deployed -->
+    <link rel="canonical" href="https://example.com/">
+    <!-- Site manifest and favicon -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="images/favicon.png" sizes="32x32" type="image/png">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nespresso Pod Caffeine Database">
+    <meta property="og:description" content="Explore a comprehensive database of Nespresso OriginalLine and VertuoLine pods with caffeine content, flavour profiles, intensity ratings and more.">
+    <meta property="og:url" content="https://example.com/">
+    <!-- Replace with a real absolute URL to a representative image for social sharing -->
+    <meta property="og:image" content="https://example.com/images/pod-preview.png">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nespresso Pod Caffeine Database">
+    <meta name="twitter:description" content="Browse caffeine content and tasting notes for every Nespresso coffee pod.">
+    <meta name="twitter:image" content="https://example.com/images/pod-preview.png">
+
     <!-- Google Font for modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,13 +45,25 @@
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
     <!-- Custom styles -->
     <link rel="stylesheet" href="styles.css">
+
+    <!--
+      Structured data will be injected via script.js using JSON‑LD. Search
+      engines rely on structured data to better understand the content of the
+      page. See script.js for implementation.
+    -->
 </head>
 <body>
     <header>
         <h1>Espresso Pod Database</h1>
-        <p class="tagline">Explore Nespresso OriginalLine and VertuoLine pods with caffeine content, intensity ratings and flavour notes.</p>
+        <p class="tagline">Explore Nespresso OriginalLine and VertuoLine pods with caffeine content, intensity ratings and flavor notes.</p>
     </header>
     <main>
+        <!-- Introductory section for SEO rich content and user context -->
+        <section class="intro">
+            <h2>Comprehensive Nespresso Pod Caffeine Guide</h2>
+            <p>Welcome to the ultimate database of Nespresso pods. Whether you enjoy rich espresso shots, balanced lungo cups or refreshing iced coffee, this site provides caffeine content, flavour profiles and intensity ratings for every Nespresso <strong>OriginalLine</strong> and <strong>VertuoLine</strong> coffee capsule.</p>
+            <p>Use our search, sort and filter tools to compare pods by aromatic notes, roast level, brew size or caffeine mg. Planning your caffeine intake just became effortless—find high‑intensity espresso pods, mellow lungo blends and decaffeinated options all in one place.</p>
+        </section>
         <!-- A simple button to open the filter modal for mobile/tablet devices -->
         <div class="filter-button-container">
             <button id="filterBtn" class="filter-btn">Filters</button>
