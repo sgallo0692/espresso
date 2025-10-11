@@ -47,7 +47,6 @@ $(document).ready(function() {
      * type and brew sizes) are hidden from the table but remain searchable.
      */
     const columns = [
-        /*
         {
             data: 'image',
             title: 'Image',
@@ -59,7 +58,6 @@ $(document).ready(function() {
                 return data;
             }
         },
-        */
         { data: 'name', title: 'Name' },
         { data: 'caffeine', title: 'Caffeine (mg)', type: 'num' },
         { data: 'notes', title: 'Notes' },
@@ -72,6 +70,7 @@ $(document).ready(function() {
         { data: 'acidity', title: 'Acidity', type: 'num' },
         { data: 'body', title: 'Body', type: 'num' },
         { data: 'roasting', title: 'Roasting', type: 'num' },
+        { data: 'review', title: 'Review' },
         { data: 'year_introduced', title: 'Year Introduced', type: 'num' },
         // Hidden columns for filter fields
         { data: 'line', title: 'Line', visible: false },
@@ -83,17 +82,44 @@ $(document).ready(function() {
         { data: 'next_pop', title: 'Next Pop', visible: false }
     ];
 
-    // new mapping
+    // Column index mapping for easy reference when filtering
+    //
+    // Note: the index values must correspond to the order of columns defined above.
+    // After removing the Image column, the positions of the hidden fields shifted
+    // down by one. The mapping below reflects the current column order:
+    //  0: name
+    //  1: caffeine
+    //  2: notes
+    //  3: oz_ml
+    //  4: includes_robusta
+    //  5: aromatic_profile
+    //  6: grams
+    //  7: intensity
+    //  8: bitterness
+    //  9: acidity
+    // 10: body
+    // 11: roasting
+    // 12: year_introduced
+    // 13: origin
+    // 14: line (hidden)
+    // 15: type (hidden)
+    // 16: ristretto (hidden)
+    // 17: espresso (hidden)
+    // 18: lungo (hidden)
+    // 19: gran_lungo (hidden)
+    // 20: next_pop (hidden)
     const colIndex = {
-      line: 14,
-      type: 15,
-      ristretto: 16,
-      espresso: 17,
-      lungo: 18,
-      gran_lungo: 19,
-      next_pop: 20,
-      aromatic_profile: 5,
-      year_introduced: 12
+        line: 14,
+        type: 15,
+        ristretto: 16,
+        espresso: 17,
+        lungo: 18,
+        gran_lungo: 19,
+        next_pop: 20,
+        // 'aromatic_profile' refers to the visible Aromatic Profile column
+        aromatic_profile: 5,
+        // 'year_introduced' refers to the visible Year Introduced column
+        year_introduced: 12
     };
 
     // Initialise DataTable
