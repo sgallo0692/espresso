@@ -84,44 +84,42 @@ $(document).ready(function() {
         { data: 'next_pop', title: 'Next Pop', visible: false }
     ];
 
-    // Column index mapping for easy reference when filtering
-    //
-    // Note: the index values must correspond to the order of columns defined above.
-    // After removing the Image column, the positions of the hidden fields shifted
-    // down by one. The mapping below reflects the current column order:
-    //  0: name
-    //  1: caffeine
-    //  2: notes
-    //  3: oz_ml
-    //  4: includes_robusta
-    //  5: aromatic_profile
-    //  6: grams
-    //  7: intensity
-    //  8: bitterness
-    //  9: acidity
-    // 10: body
-    // 11: roasting
-    // 12: year_introduced
-    // 13: origin
-    // 14: line (hidden)
-    // 15: type (hidden)
-    // 16: ristretto (hidden)
-    // 17: espresso (hidden)
-    // 18: lungo (hidden)
-    // 19: gran_lungo (hidden)
-    // 20: next_pop (hidden)
+    // Column index mapping for easy reference when filtering.
+    // These indexes must match the `columns` array above exactly.
+    //  0: image
+    //  1: name
+    //  2: caffeine
+    //  3: notes
+    //  4: oz_ml
+    //  5: includes_robusta
+    //  6: aromatic_profile
+    //  7: grams
+    //  8: intensity
+    //  9: bitterness
+    // 10: acidity
+    // 11: body
+    // 12: roasting
+    // 13: review
+    // 14: year_introduced
+    // 15: line (hidden)
+    // 16: type (hidden)
+    // 17: ristretto (hidden)
+    // 18: espresso (hidden)
+    // 19: lungo (hidden)
+    // 20: gran_lungo (hidden)
+    // 21: next_pop (hidden)
     const colIndex = {
-        line: 14,
-        type: 15,
-        ristretto: 16,
-        espresso: 17,
-        lungo: 18,
-        gran_lungo: 19,
-        next_pop: 20,
+        line: 15,
+        type: 16,
+        ristretto: 17,
+        espresso: 18,
+        lungo: 19,
+        gran_lungo: 20,
+        next_pop: 21,
         // 'aromatic_profile' refers to the visible Aromatic Profile column
-        aromatic_profile: 5,
+        aromatic_profile: 6,
         // 'year_introduced' refers to the visible Year Introduced column
-        year_introduced: 12
+        year_introduced: 14
     };
 
     // Initialise DataTable
