@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pod Scout — Nespresso Pod Finder &amp; Caffeine Guide</title>
-  <meta name="description" content="Search Nespresso Vertuo, Original and Professional pods. Compare caffeine in milligrams per pod, brew sizes, taste intensity and flavor notes.">
+  <title>Nespresso Caffeine Chart &amp; Pod Finder | Pod Scout</title>
+  <meta name="description" content="How much caffeine is in your Nespresso pod? Search 306 Vertuo, Original and Professional coffees by name or flavor. Compare mg per pod, cup size and older recipes.">
+  <meta name="google-site-verification" content="yQ78Ht01kAm4mH_QLi3t8WR0FBjgI_0TP-6B7XzeuR0">
   <meta name="theme-color" content="#fff4df">
   <link rel="canonical" href="https://espresso-a6v.pages.dev/">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
@@ -13,10 +14,15 @@
   <meta property="og:title" content="Pod Scout — Nespresso pod finder">
   <meta property="og:description" content="How much caffeine is in your pod? Search by name or flavor and compare coffees by the milligram.">
   <meta property="og:url" content="https://espresso-a6v.pages.dev/">
-  <meta property="og:image" content="https://espresso-a6v.pages.dev/images/pod-pals.webp">
+  <meta property="og:image" content="https://espresso-a6v.pages.dev/images/coffee-guide.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://espresso-a6v.pages.dev/","name":"Pod Scout","inLanguage":"en","description":"Independent Nespresso caffeine charts, comparisons and pod finder."}</script>
   <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="share.js"></script>
   <script defer src="data.js"></script>
   <script defer src="script.js"></script>
 </head>
@@ -38,7 +44,8 @@
   <header>
     <nav class="wrap" aria-label="Main">
       <a class="brand" href="./" aria-label="Pod Scout home"><img src="images/mark.svg" width="40" height="40" alt="">Pod Scout</a>
-      <button id="guideBtn" aria-label="Caffeine guide" aria-haspopup="dialog"><svg class="icon"><use href="#book"/></svg><span>Caffeine guide</span></button>
+      <a class="calcLink" href="./nespresso-caffeine-calculator/" aria-label="Caffeine calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.1m3.9 0h.1m3.9 0h.1M8 16h.1m3.9 0h.1m3.9 0h.1"/></svg><span>Calculator</span></a>
+      <a id="guideBtn" href="./nespresso-caffeine-chart/" aria-label="Caffeine charts"><svg class="icon"><use href="#book"/></svg><span>Caffeine charts</span></a>
       <button id="savedBtn" aria-pressed="false"><svg class="icon"><use href="#heart"/></svg>Saved<span id="savedCount" hidden></span></button>
     </nav>
     <div class="hero wrap">
@@ -85,12 +92,22 @@
         <button id="reset" hidden>Clear all</button>
       </div>
     </div>
-    <noscript>Please enable JavaScript to search the pod catalog.</noscript>
-    <section aria-label="Pod results" id="results"></section>
+    <noscript><p>See the full <a href="./nespresso-caffeine-chart/">Nespresso caffeine charts</a> or enable JavaScript for instant search.</p></noscript>
+    <section aria-label="Pod results" id="results"><article class="card"><div class="identity"><img src="/images/melozio.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-vertuo-caffeine/#vertuo-melozio" data-open="vertuo-melozio">Melozio</a><div class="meta">Vertuo · 7.77 oz</div></div></div><strong>145 mg</strong></article><article class="card"><div class="identity"><img src="/images/arpeggio.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-original-caffeine/#original-firenze-arpeggio" data-open="original-firenze-arpeggio">Firenze Arpeggio</a><div class="meta">Original · 0.85 oz</div></div></div><strong>63 mg</strong></article><article class="card"><div class="identity"><img src="/images/double_espresso_chiaro.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-vertuo-caffeine/#vertuo-double-espresso-chiaro" data-open="vertuo-double-espresso-chiaro">Double Espresso Chiaro</a><div class="meta">Vertuo · 2.7 oz</div></div></div><strong>115 mg</strong></article><article class="card"><div class="identity"><img src="/images/stormio_boost.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-vertuo-caffeine/#vertuo-stormio-boost" data-open="vertuo-stormio-boost">Stormio Boost</a><div class="meta">Vertuo · 7.77 oz</div></div></div><strong>200 mg</strong></article><article class="card"><div class="identity"><img src="/images/kazaar.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-original-caffeine/#original-palermo-kazaar" data-open="original-palermo-kazaar">Palermo Kazaar</a><div class="meta">Original · 0.85 oz</div></div></div><strong>113 mg</strong></article><article class="card"><div class="identity"><img src="/images/half_caffeinato.png" width="52" height="52" alt="" loading="lazy"><div><a class="open" href="/nespresso-vertuo-caffeine/#vertuo-half-caffeinato" data-open="vertuo-half-caffeinato">Half Caffeinato</a><div class="meta">Vertuo · 7.77 oz</div></div></div><strong>83 mg</strong></article></section>
     <div id="empty" hidden>
       <h2></h2><p></p><button class="primary">View all pods</button>
     </div>
     <button id="more" hidden></button>
+    <!-- guides:start -->
+    <section class="reading">
+      <h2><a href="/nespresso-caffeine-chart/">Nespresso caffeine charts</a></h2>
+      <p>Compare 240 caffeine amounts across 306 capsules. Choose your machine or check the weight printed on your sleeve.</p>
+      <div class="topicList"><a href="/nespresso-vertuo-caffeine/"><img src="/images/melozio.png" width="42" height="42" alt="" loading="lazy">Vertuo · 139 pods</a><a href="/nespresso-original-caffeine/"><img src="/images/arpeggio.png" width="42" height="42" alt="" loading="lazy">Original · 142 pods</a><a href="/nespresso-professional-caffeine/"><img src="/images/forte_extra.png" width="42" height="42" alt="" loading="lazy">Professional · 25 pods</a><a href="/nespresso-caffeine-changes/"><img src="/images/fortado.png" width="42" height="42" alt="" loading="lazy">Old vs. new sleeves</a><a href="/nespresso-caffeine-calculator/"><img src="/images/melozio.png" width="42" height="42" alt="" loading="lazy">Caffeine calculator</a></div>
+      <h3>How much caffeine is in one pod?</h3>
+      <p>One 10.8 g Melozio has about 145 mg in a 230 ml mug. The 8.8 g Double Espresso Scuro has about 170 mg in 80 ml. Even a small cup can contain more caffeine than a full mug.</p>
+      <div class="textLinks"><a href="/melozio-caffeine/">Melozio, Boost &amp; decaf</a><a href="/double-espresso-caffeine/">Chiaro, Dolce &amp; Scuro</a><a href="/strongest-nespresso-pods/">Most caffeine by size</a><a href="/nespresso-decaf-caffeine/">Decaf &amp; half-caf</a><a href="/starbucks-nespresso-caffeine/">Starbucks by Nespresso</a><a href="/nespresso-caffeine-chart/">All caffeine charts</a></div>
+    </section>
+    <!-- guides:end -->
     <footer><span>Pod Scout is an independent guide to Nespresso capsules.</span><button id="sources">Data &amp; sources</button></footer>
     <button id="back" aria-label="Back to search" hidden><svg class="icon"><use href="#search"/></svg>Search</button>
   </main>

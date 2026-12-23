@@ -285,3 +285,40 @@ legend {margin-top:0}
   #savedBtn {padding-inline:9px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.open,.calcLink,#guideBtn,.primary,.detailActions a {text-decoration:none}
+.calcLink,#guideBtn,.detailActions a,.detailActions button,.shareLink {display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:650;font-size:.9375rem;min-height:44px}
+.detailActions {display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.detailActions a,.detailActions button,.shareLink {border:1px solid #d7ccc2;padding:0 14px;border-radius:25px}
+.detailActions a {background:var(--ink);color:white}
+.reading {margin-top:42px;border-top:1px solid var(--rule);padding-top:30px}
+.reading p {color:var(--soft);margin:10px 0 20px;max-width:66ch}
+.reading h2 a {text-decoration:none}
+.topicList {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
+.topicList a {display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;background:white;border:1px solid var(--rule);border-radius:16px;padding:13px 16px;letter-spacing:-.02em}
+.topicList a:hover,.detailActions button:hover,.shareLink:hover {background:var(--cream)}
+.topicList img {object-fit:contain;width:42px;height:42px;flex:none}
+.reading h3 {font-size:1.05rem}
+.reading .textLinks {display:flex;flex-wrap:wrap;gap:12px 24px}
+.textLinks a {font-weight:600;color:#774523}
+@media(max-width:940px){
+  .calcLink span {display:none}
+  .calcLink {width:32px}
+}
+@media(max-width:715px){
+  #guideBtn {width:34px}
+  .calcLink {width:34px}
+  #guideBtn .icon,.calcLink .icon {width:21px;height:21px}
+  .reading {margin-top:22px}
+  .topicList {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topicList a {font-size:.9rem;gap:8px;padding:10px 8px}
+  .topicList img {width:32px;height:32px}
+}
+@media(max-width:369px){
+  nav {gap:4px}
+  .brand {font-size:1.32rem}
+  .brand img {width:29px;height:29px}
+  #guideBtn,.calcLink {width:30px}
+  #savedBtn {gap:4px;padding-inline:7px}
+  .detailActions a,.detailActions button {font-size:.875rem;padding:0 10px}
+}

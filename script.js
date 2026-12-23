@@ -150,7 +150,7 @@ function card(p,i) {
     <div class="identity">
       ${photo(p,i<6?'eager':'lazy')}
       <div>
-        <button class="open" data-open="${p.id}" aria-haspopup="dialog" aria-label="${escapeText(p.name)}, ${p.line}, ${ounces[p.ml]} oz, ${caffeine}">${escapeText(p.name)}</button>
+        <a class="open" href="${podLink(p)}" data-open="${p.id}" aria-haspopup="dialog" aria-label="${escapeText(p.name)}, ${p.line}, ${ounces[p.ml]} oz, ${caffeine}">${escapeText(p.name)}</a>
         <div class="meta">${p.line}<span>${ounces[p.ml]} oz</span></div>
       </div>
     </div>
@@ -240,11 +240,15 @@ function showDetail(p) {
       <h2 id="detailName">${escapeText(p.name)}</h2>
       <div class="meta">${p.line}<span>${ounces[p.ml]} oz (${p.ml} ml)</span>${p.archive?'<span>Archive</span>':''}</div>
       ${meter(p)}
+      <div class="detailActions">
+        <button type="button" data-share="/#${p.id}" data-title="${escapeText(p.name)} · ${p.line}${p.mg===null?'':' · '+p.mg+' mg'} | Pod Scout">Share pod</button>
+        <a href="./nespresso-caffeine-calculator/#${p.id}">Add to calculator</a>
+      </div>
       <p class="info">${info} ${escapeText(p.info||'')}</p>
       ${p.xl?'<p class="info">XL capsule. Check your machine’s compatibility before brewing.</p>':''}
       <dl class="stats">${stats.filter(([,v])=>v).map(([k,v])=>`<div class="${k==='Brew sizes'?'wide':''}"><dt>${k}</dt><dd>${escapeText(v)}</dd></div>`).join('')}</dl>
       ${ratings.map(([label,v])=>`<div class="ratings">${label}<span class="rating" role="img" aria-label="${v} out of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=v?'filled':''}"></i>`).join('')}</span></div>`).join('')}
-      <div class="links">${urls.map(([label,url])=>`<a href="${escapeText(url)}" target="_blank" rel="noopener">${escapeText(label)}</a>`).join('')}</div>
+      <div class="links"><a href="${podLink(p)}">Compare ${escapeText(p.name)} with other pods</a>${urls.map(([label,url])=>`<a href="${escapeText(url)}" target="_blank" rel="noopener">${escapeText(label)}</a>`).join('')}</div>
     </div>`;
   openDialog(detail);
 }
@@ -263,9 +267,14 @@ function closeDetail() {
 window.addEventListener('hashchange',handleHash);
 detail.addEventListener('cancel',e=>{e.preventDefault(); closeDetail()});
 detail.addEventListener('close',()=>{if(savedOnly) render()});
+function podLink(p) {
+  return './nespresso-'+p.line.toLowerCase()+'-caffeine/#'+p.id;
+}
 document.addEventListener('click',e=>{
-  const button=e.target.closest('button');
+  const button=e.target.closest('button, a[data-open]');
   if(button?.dataset.open){
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+    e.preventDefault();
     history.pushState({pod:button.dataset.open},'','#'+button.dataset.open);
     handleHash();
   }
@@ -310,7 +319,7 @@ $('#savedBtn').onclick=()=>{
   render();
 };
 order.onchange=()=>{saveSettings();render()};
-$('#guideBtn').onclick=$('#sources').onclick=()=>openDialog(guide);
+$('#sources').onclick=()=>openDialog(guide);
 function draftCount() {
   const count=selectPods(getDraft()).length;
   $('#apply').textContent=`Show ${count} ${count===1?'pod':'pods'}`;
@@ -322,12 +331,3 @@ criteria.onsubmit=e=>{e.preventDefault();applied=getDraft();saveSettings();rende
 
 render();
 handleHash();
-const schema=document.createElement('script');
-schema.type='application/ld+json';
-schema.textContent=JSON.stringify({
-  '@context':'https://schema.org','@type':'ItemList',name:'Nespresso pod finder',
-  itemListElement:podData.map((p,i)=>({
-    '@type':'ListItem',position:i+1,name:p.name+' · '+p.line,url:new URL('#'+p.id,location.href).href
-  }))
-});
-document.head.appendChild(schema);

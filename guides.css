@@ -1,0 +1,115 @@
+.guidePage .wrap {max-width:990px}
+nav a:not(.brand) {display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:650}
+nav a:hover,.podTitle a:hover {text-decoration:underline}
+.lead {display:grid;grid-template-columns:minmax(0,1fr) 28%;gap:4%;padding:28px 0 45px;align-items:center}
+.lead>div>a,.lead>div>span {color:#914513;font-weight:700;font-size:.93rem}
+.lead h1 {font-size:clamp(2rem,4.45vw,3.3rem);margin:12px 0}
+.lead p {color:#5e493a;font-size:1.1rem;line-height:1.55}
+.podStack {display:flex;align-items:center;justify-content:center}
+.podStack img {width:43%;height:auto;object-fit:contain;filter:drop-shadow(0 9px 7px #4b32151c);transform:rotate(-16deg)}
+.podStack img:nth-child(2){width:51%;z-index:1;transform:translateY(12%);margin:0 -20%}
+.podStack img:last-child{transform:rotate(16deg)}
+main.guideMain {display:block;overflow-wrap:anywhere}
+.guideMain :is(section,aside) {margin-top:36px;scroll-margin-top:16px}
+.guideMain h2 {font-size:clamp(1.45rem,3vw,2rem);font-weight:640;margin-bottom:16px;letter-spacing:-.042em}
+.guideMain p {max-width:74ch;color:#625249;line-height:1.58;margin:12px 0}
+.guideMain p a {color:#844113;font-weight:660}
+.guideMain .answer h2,.guideMain aside h2 {font-size:1.4rem;margin-bottom:0}
+.guideMain .method {padding-top:24px;border-top:1px solid var(--rule);font-size:.93rem}
+.guideMain footer {flex-direction:row;flex-wrap:wrap;gap:12px 20px;margin-top:24px}
+.toolRow,.jumps,.tools,.refine {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.toolRow {padding:15px 0;margin-bottom:20px;border-bottom:1px solid var(--rule);gap:20px}
+.toolRow a {margin-left:auto;font-weight:650;font-size:.94rem}
+.tools a,.jumps a {display:inline-flex;min-height:44px;align-items:center;text-decoration:none;border:1px solid var(--rule);border-radius:32px;padding:8px 15px;font-size:.94rem;font-weight:650;background:white}
+.tools a:first-child {background:var(--ink);color:white}
+.jumps {gap:8px}
+.jumps a:hover,.tools a:hover {border-color:var(--ink)}
+.refine {margin:18px 0;color:var(--soft);font-size:.92rem}
+.guideMain input {font-size:1rem;background:white;color:var(--ink);padding:12px 15px;min-height:50px;border:1px solid #cec4b9;border-radius:14px;width:100%;font-weight:450}
+.guideMain input[type=search]::-webkit-search-cancel-button {display:block}
+.refine input {flex:1;max-width:440px}
+.list {border:1px solid var(--rule);background:white;border-radius:18px}
+.entry {display:grid;grid-template-columns:2fr 1.3fr 1fr .72fr;gap:16px;align-items:center;padding:15px 20px;scroll-margin-top:18vh}
+.entry+.entry,.suggest+.suggest,.picked+.picked {border-top:1px solid var(--rule)}
+.entry:target {background:var(--cream);outline:2px solid #ee6a24;border-radius:14px}
+.podTitle {display:flex;align-items:center;gap:12px;font-weight:720;line-height:1.25;letter-spacing:-.018em}
+.podTitle img {flex:none;object-fit:contain}
+.podTitle a {text-decoration:none}
+.podTitle span,.taste span,.versions span {display:block;color:var(--soft);font-size:.835rem;letter-spacing:0;font-weight:470;margin-top:4px}
+.taste {font-size:.91rem}
+.dose {text-align:right;justify-self:stretch}
+.dose b,.versions b,.versions strong,.suggest b {font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:-.03em}
+.dose b {font-size:1.25rem}
+.dose .track {margin-top:6px}
+.cite {font-size:.83rem;color:#735745;text-align:right}
+.cite a {display:block;padding:4px 0}
+.versions {grid-column:span 2;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;align-items:center}
+.versions b {display:block;color:var(--ink);font-size:1.05rem}
+.versions strong {justify-self:end;background:var(--cream);color:#883b0e;border-radius:22px;padding:6px 10px}
+.totalBox,.picked,.suggest {display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 20px}
+.totalBox {background:var(--ink);color:var(--cream);border-radius:20px;padding:24px}
+.totalBox strong {display:block;font:690 2.5rem/1.1 var(--display);letter-spacing:-.04em}
+#resetMix {color:var(--cream);text-decoration:underline;text-underline-offset:4px}
+#resetMix:disabled {opacity:.65;cursor:default}
+.picked {padding-inline:0}
+.picked .podTitle {flex:1}
+.stepper {display:flex;align-items:center;gap:7px;font-weight:670}
+.stepper button,.plus {display:grid;place-items:center;font-size:1.32rem;width:44px;height:44px;border-radius:50%;background:var(--cream)}
+.lookup {display:block;font-weight:720;font-size:1.2rem;margin:25px 0 14px}
+.lookup input {display:block;margin-top:10px}
+.suggest {width:100%;text-align:left;font-size:1rem}
+.suggest:hover {background:#fff9ef;border-radius:16px}
+.suggest b {margin-left:auto}
+.suggest .plus {flex:none;background:none}
+#showNext {margin-top:12px}
+#suggestions p {padding-inline:18px}
+@media(max-width:760px){
+  nav {gap:14px;font-size:.88rem}
+  .lead {display:block;padding:12px 0 24px}
+  .lead h1 {margin:9px 0 10px}
+  .lead p {font-size:1rem;line-height:1.45}
+  .podStack,.taste {display:none}
+  .toolRow {gap:12px;padding:10px 0;margin-bottom:15px}
+  .toolRow a,.toolRow button,.tools a,.jumps a {font-size:.85rem}
+  .tools a,.jumps a {padding-inline:11px}
+  .jumps,.tools {gap:6px}
+  .guideMain section {margin-top:26px}
+  .guideMain h2 {margin-bottom:12px}
+  .entry {grid-template-columns:minmax(0,1fr) auto;gap:4px 9px;padding:13px}
+  .podTitle {gap:8px;font-size:.96rem}
+  .podTitle img {height:39px;width:39px}
+  .dose {min-width:76px}
+  .dose b {font-size:1.1rem}
+  .cite {grid-column:1/-1;display:flex;gap:16px;margin-left:47px}
+  .versions {grid-row:2;grid-column:1/-1;margin-top:5px}
+  .versions span,.podTitle span {font-size:.79rem}
+  .versions+.cite {grid-row:1;grid-column:2;margin-left:0}
+  .versions b,.versions strong {font-size:.95rem}
+  .totalBox {padding:16px}
+  .totalBox strong {font-size:2rem}
+  .stepper {gap:4px}
+  .suggest {gap:6px;padding:12px 10px}
+  .plus {width:23px}
+  .suggest b {font-size:.95rem}
+  .guideMain footer {justify-content:center}
+}
+@media(max-width:369px) {
+  nav {gap:9px;font-size:.8rem}
+  .toolRow {gap:9px}
+  .toolRow a {max-width:38%;text-align:right}
+  .suggest img,.picked img {display:none}
+  .entry {padding:12px 8px}
+  .guideMain .topicList {grid-template-columns:1fr}
+}
+@media print {
+  .wrap {width:100%}
+  .toolRow,.tools,.jumps,.refine,.actionRow,.topicList,.lookup,#suggestions,.stepper button,.shareLink,#showNext,#resetMix,nav a:not(.brand),footer,.podStack {display:none!important}
+  section:has(.topicList) {display:none}
+  .lead {display:block;padding:0 0 8px}
+  .lead h1 {font-size:1.6rem}
+  .entry {break-inside:avoid;padding:6px 10px}
+  .guideMain h2 {break-after:avoid;font-size:1.2rem}
+  .guideMain section {margin-top:16px}
+  .podTitle img {width:32px;height:32px}
+  .totalBox,.totalBox strong {background:white;color:black}
+}
