@@ -1,168 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--
-      SEO meta tags
-      The title and description below use important keywords related to Nespresso and
-      espresso pods to improve search engine visibility. Adjust these values to
-      incorporate high‑volume keywords from your keyword research (Google Keyword Planner).
-    -->
-    <title>Nespresso Pod Caffeine Database – Caffeine Content, Flavor Notes & Intensity Ratings</title>
-    <meta name="description" content="Discover detailed information for every Nespresso OriginalLine and VertuoLine coffee pod, including caffeine content, flavor notes, intensity ratings, grams of coffee and brew sizes. Use our search and filter tools to find your perfect espresso or lungo capsule.">
-    <!--
-      Keywords are selected to reflect common search phrases around Nespresso pods,
-      VertuoLine and OriginalLine capsules, caffeine charts and espresso tasting
-      notes. Feel free to refine this list with high‑volume keywords from your
-      keyword planner when deploying to production.
-    -->
-    <meta name="keywords" content="Nespresso pod caffeine, espresso pod chart, VertuoLine coffee capsules, OriginalLine coffee capsules, Nespresso intensity ratings, coffee pod caffeine mg, espresso roast levels, Nespresso flavors, decaf Nespresso, lungo caffeine, ristretto pods">
-    <meta name="robots" content="index, follow">
-    <!-- Canonical URL: update the href to your final domain once deployed -->
-    <link rel="canonical" href="https://example.com/">
-    <!-- Site manifest and favicon -->
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="images/favicon.png" sizes="32x32" type="image/png">
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Nespresso Pod Caffeine Database">
-    <meta property="og:description" content="Explore a comprehensive database of Nespresso OriginalLine and VertuoLine pods with caffeine content, flavour profiles, intensity ratings and more.">
-    <meta property="og:url" content="https://example.com/">
-    <!-- Replace with a real absolute URL to a representative image for social sharing -->
-    <meta property="og:image" content="https://example.com/images/pod-preview.png">
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Nespresso Pod Caffeine Database">
-    <meta name="twitter:description" content="Browse caffeine content and tasting notes for every Nespresso coffee pod.">
-    <meta name="twitter:image" content="https://example.com/images/pod-preview.png">
-
-    <!-- Google Font for modern typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <!-- DataTables CSS -->
-    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
-    <!-- Custom styles -->
-    <link rel="stylesheet" href="styles.css">
-
-    <!--
-      Structured data will be injected via script.js using JSON‑LD. Search
-      engines rely on structured data to better understand the content of the
-      page. See script.js for implementation.
-    -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pod Scout — Nespresso Pod Finder &amp; Caffeine Guide</title>
+  <meta name="description" content="Search Nespresso Vertuo, Original and Professional pods. Compare caffeine in milligrams per pod, brew sizes, taste intensity and flavor notes.">
+  <meta name="theme-color" content="#fff4df">
+  <link rel="canonical" href="https://espresso-a6v.pages.dev/">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pod Scout — Nespresso pod finder">
+  <meta property="og:description" content="How much caffeine is in your pod? Search by name or flavor and compare coffees by the milligram.">
+  <meta property="og:url" content="https://espresso-a6v.pages.dev/">
+  <meta property="og:image" content="https://espresso-a6v.pages.dev/images/pod-pals.webp">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <header>
-        <h1>Espresso Pod Database</h1>
-        <p class="tagline">Explore Nespresso OriginalLine and VertuoLine pods with caffeine content, intensity ratings and flavor notes.</p>
-    </header>
-    <main>
-        <!-- Introductory section for SEO rich content and user context -->
-        <section class="intro">
-            <h2>Comprehensive Nespresso Pod Caffeine Guide</h2>
-            <p>Welcome to the ultimate database of Nespresso pods. Whether you enjoy rich espresso shots, balanced lungo cups or refreshing iced coffee, this site provides caffeine content, flavour profiles and intensity ratings for every Nespresso <strong>OriginalLine</strong> and <strong>VertuoLine</strong> coffee capsule.</p>
-            <p>Use our search, sort and filter tools to compare pods by aromatic notes, roast level, brew size or caffeine mg. Planning your caffeine intake just became effortless—find high‑intensity espresso pods, mellow lungo blends and decaffeinated options all in one place.</p>
-        </section>
-        <!-- A simple button to open the filter modal for mobile/tablet devices -->
-        <div class="filter-button-container">
-            <button id="filterBtn" class="filter-btn">Filters</button>
-        </div>
-
-        <!-- Hidden filter modal. It will appear when the Filters button is clicked -->
-        <div id="filterModal" class="filter-modal" aria-hidden="true">
-            <div class="filter-content">
-                <h2>Filter Pods</h2>
-                <div class="filter-group">
-                    <label for="modalLineFilter">Line</label>
-                    <select id="modalLineFilter">
-                        <option value="">All lines</option>
-                        <option value="OriginalLine">OriginalLine</option>
-                        <option value="VertuoLine">VertuoLine</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalTypeFilter">Type</label>
-                    <select id="modalTypeFilter">
-                        <option value="">All types</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalRistrettoFilter">Ristretto</label>
-                    <select id="modalRistrettoFilter">
-                        <option value="">All</option>
-                        <!-- Use logical yes/no values so the script can map to ✓ or empty search -->
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalEspressoFilter">Espresso</label>
-                    <select id="modalEspressoFilter">
-                        <option value="">All</option>
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalLungoFilter">Lungo</label>
-                    <select id="modalLungoFilter">
-                        <option value="">All</option>
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalGranLungoFilter">Gran Lungo</label>
-                    <select id="modalGranLungoFilter">
-                        <option value="">All</option>
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalNextPopFilter">Next Pop</label>
-                    <select id="modalNextPopFilter">
-                        <option value="">All</option>
-                        <!-- Represent Next Pop as yes/no because dataset only contains ✓ or blank -->
-                        <option value="yes">Yes</option>
-                        <option value="no">No</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalAromaFilter">Aromatic profile</label>
-                    <select id="modalAromaFilter">
-                        <option value="">All profiles</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="modalYearFilter">Year introduced</label>
-                    <select id="modalYearFilter">
-                        <option value="">All years</option>
-                    </select>
-                </div>
-                <div class="filter-actions">
-                    <button id="applyFilters" class="apply-btn">Apply</button>
-                    <button id="resetFilters" class="reset-btn">Reset</button>
-                    <button id="closeFilters" class="close-btn">Close</button>
-                </div>
-            </div>
-        </div>
-        <section class="table-section">
-            <table id="podTable" class="display" style="width:100%">
-                <!-- DataTables will populate this table -->
-            </table>
-        </section>
-    </main>
-    <footer>
-        <p>Data sourced from <a href="https://docs.google.com/spreadsheets/d/1BZ3MVT9Jr1NmYBIlXPKI-Otgv7clnrXr-mBQtT3gln0/edit" target="_blank">Alvin's Nespresso coffee capsule info</a> (updated <strong>October&nbsp;7,&nbsp;2025</strong>).</p>
-    </footer>
-    <!-- jQuery and DataTables JS -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
-    <!-- Data for the table -->
-    <script src="data.js"></script>
-    <!-- Custom script that builds the DataTable -->
-    <script src="script.js"></script>
+  <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.5 5.5 0 0 0-7.8 0l-1 1-1-1A5.5 5.5 0 0 0 3.2 13L12 21l8.8-8a5.7 5.7 0 0 0 0-8.1Z"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+    <symbol id="sort" viewBox="0 0 24 24"><path d="M3 6h18M3 12h12M3 18h6"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width="1.8" d="M14.5 2 4.3 13.6h6.4L9.5 22l10.2-11.6h-6.4Z"/></symbol>
+    <symbol id="original" viewBox="0 0 24 24"><path d="M3 20h18M4.5 20l2-15c.3-2.3 10.7-2.3 11 0l2 15M6.5 5q5.5 3 11 0"/></symbol>
+    <symbol id="vertuo" viewBox="0 0 24 24"><path d="M1.5 18.5h21M3 18.5v-2a9 10 0 0 1 18 0v2M8 15c0-3 1.1-5 2.1-5.8m5.9 5.8c0-3-1.1-5-2.1-5.8"/></symbol>
+    <symbol id="professional" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="5.8"/><ellipse cx="12" cy="12" rx="6.7" ry="3"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6.5-2.3-10-1v14c3.5-1.3 7-1 10 1 3-2 6.5-2.3 10-1V5c-3.5-1.3-7-1-10 1Zm0 0v14"/></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="./" aria-label="Pod Scout home"><img src="images/mark.svg" width="40" height="40" alt="">Pod Scout</a>
+      <button id="guideBtn" aria-label="Caffeine guide" aria-haspopup="dialog"><svg class="icon"><use href="#book"/></svg><span>Caffeine guide</span></button>
+      <button id="savedBtn" aria-pressed="false"><svg class="icon"><use href="#heart"/></svg>Saved<span id="savedCount" hidden></span></button>
+    </nav>
+    <div class="hero wrap">
+      <div class="intro">
+        <h1>Nespresso <br>pod finder<span>.</span></h1>
+        <p>Compare caffeine per pod<span>, cup sizes, and flavor notes.</span></p>
+      </div>
+      <img class="art" src="images/pod-pals.webp" width="960" height="506" alt="" fetchpriority="high">
+      <form id="searchForm" role="search" autocomplete="off">
+        <svg class="icon"><use href="#search"/></svg>
+        <input type="search" enterkeyhint="search" id="query" placeholder="Search by pod name or flavor" aria-label="Search pods by name or flavor" maxlength="120" spellcheck="false">
+        <kbd aria-hidden="true">/</kbd>
+        <button type="button" id="clearSearch" aria-label="Clear search" hidden><svg class="icon"><use href="#close"/></svg></button>
+      </form>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="controls">
+      <div class="machines" role="group" aria-label="Machine line">
+        <button data-line="" aria-pressed="true">All pods</button>
+        <button data-line="Vertuo" aria-pressed="false"><svg class="icon"><use href="#vertuo"/></svg>Vertuo</button>
+        <button data-line="Original" aria-pressed="false"><svg class="icon"><use href="#original"/></svg>Original</button>
+        <button data-line="Professional" aria-pressed="false" aria-label="Professional"><svg class="icon"><use href="#professional"/></svg>Pro<span>fessional</span></button>
+      </div>
+      <div class="options">
+        <button id="filterBtn" aria-haspopup="dialog"><svg class="icon"><use href="#filter"/></svg>Filters<span id="filterCount" hidden></span></button>
+        <label class="sort">
+          <svg class="icon"><use href="#sort"/></svg>
+          <span id="sortLabel" aria-hidden="true">Featured</span>
+          <svg class="icon"><use href="#down"/></svg>
+          <select id="order" aria-label="Sort pods">
+            <option value="featured">Featured</option>
+            <option value="high">Most caffeine</option>
+            <option value="low">Least caffeine</option>
+            <option value="name">Name A–Z</option>
+            <option value="intensity">Highest intensity</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="status">
+      <span id="summary" role="status" aria-live="polite" aria-atomic="true"></span>
+      <div class="activeFilters"><div id="applied"></div>
+        <button id="reset" hidden>Clear all</button>
+      </div>
+    </div>
+    <noscript>Please enable JavaScript to search the pod catalog.</noscript>
+    <section aria-label="Pod results" id="results"></section>
+    <div id="empty" hidden>
+      <h2></h2><p></p><button class="primary">View all pods</button>
+    </div>
+    <button id="more" hidden></button>
+    <footer><span>Pod Scout is an independent guide to Nespresso capsules.</span><button id="sources">Data &amp; sources</button></footer>
+    <button id="back" aria-label="Back to search" hidden><svg class="icon"><use href="#search"/></svg>Search</button>
+  </main>
+  <dialog id="filters" aria-labelledby="filterTitle">
+    <form id="criteria">
+      <div class="sheetHeader"><h2 id="filterTitle">Filters</h2><button type="button" class="close" aria-label="Close filters"><svg class="icon"><use href="#close"/></svg></button></div>
+      <div class="scroll">
+        <fieldset><legend>Caffeine per pod</legend><div class="choices" id="levels"></div></fieldset>
+        <fieldset><legend>Cup size</legend><div class="choices" id="sizes"></div></fieldset>
+        <label class="field">Taste intensity<select name="intensity"><option value="">Any intensity</option><option value="1">Mild (1–5)</option><option value="6">Medium (6–8)</option><option value="9">Intense (9–13)</option></select></label>
+        <label class="field">Collection<select name="collection"><option value="">All collections</option></select></label>
+        <label class="field">Flavor notes<input name="aroma" type="text" maxlength="64" placeholder="e.g. cocoa, cereal, fruit"></label>
+        <label class="field">Year introduced<select name="year"><option value="">All years</option></select></label>
+        <label class="check"><input type="checkbox" name="xl"> Only show Vertuo XL pods</label>
+        <label class="check"><input type="checkbox" name="known"> Only show pods with caffeine data</label>
+        <label class="check"><input type="checkbox" name="hideArchive"> Hide archived releases</label>
+      </div>
+      <div class="actions"><button id="resetDraft" type="button">Reset filters</button><button class="primary" type="submit" id="apply">Show pods</button></div>
+    </form>
+  </dialog>
+  <dialog id="detail" aria-labelledby="detailName"></dialog>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <div class="sheetHeader"><h2 id="guideTitle">Caffeine guide</h2><button class="close" aria-label="Close guide"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="scroll">
+      <p>Milligrams (mg) show the approximate caffeine in one capsule brewed at the size shown. A carafe counts as one full brew.</p>
+      <div id="scale"></div>
+      <p>These bands help compare pods. Taste intensity describes the roast, bitterness and body of the coffee. A bold-tasting espresso can have less caffeine than a mild mug.</p>
+      <h3>Why amounts vary</h3>
+      <p>Blend, brewing method and market affect the amount in your cup. Some recipes have changed. Open a pod and match the coffee weight to your sleeve when comparing versions.</p>
+      <p>“Unknown” means we couldn’t verify a value for that capsule. Decaf coffee can still contain a little caffeine.</p>
+      <h3>Data &amp; sources</h3>
+      <p>Checked December 2026. We use <a href="https://www.nespresso.com/tw/en/faq-product-information" target="_blank" rel="noopener">Nespresso’s published serving data</a> where available, supplemented by <a href="https://docs.google.com/spreadsheets/d/1kZJCdTmqQla2ha3DDYyixQDIUuf9wLvt3122akBkhgM/edit" target="_blank" rel="noopener">Alvin Bunk’s capsule charts</a> and other referenced guides. Each pod links to its sources.</p>
+      <p>The catalog includes <a href="https://www.nespresso.com/us/en/vertuo-coffee-pods" target="_blank" rel="noopener">Vertuo</a>, <a href="https://www.nespresso.com/us/en/original-coffee-pods" target="_blank" rel="noopener">Original</a> and Professional coffees, including seasonal and discontinued releases. Availability varies by country.</p>
+      <p>Product imagery comes from Nespresso and the capsule charts. An outline represents the machine line when a photo is unavailable.</p>
+    </div>
+  </dialog>
 </body>
 </html>

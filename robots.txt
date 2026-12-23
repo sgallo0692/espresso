@@ -1,5 +1,3 @@
 User-agent: *
-Disallow:
-
-# Point search engines to your sitemap. Replace example.com with your domain.
-Sitemap: https://example.com/sitemap.xml
+Allow: /
+Sitemap: https://espresso-a6v.pages.dev/sitemap.xml
